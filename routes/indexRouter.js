@@ -39,9 +39,9 @@ router.post("/new", (req, res) => {
   res.redirect("/")
 })
 
-router.get("/messages/:messageId", (req, res, next) => {
+router.get("/message/:messageId", (req, res, next) => {
   const { messageId } = req.params;
-  const message = messages[messageId - 1];
+  const message = messages[messageId];
 
   if (!message) {
     return next(new CustomNotFoundError("Message not found!"))

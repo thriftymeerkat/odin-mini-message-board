@@ -13,8 +13,8 @@
     <h1><%= title %></h1>
     <ul>
     <!-- views/messages.ejs -->
-    <% messages.forEach((message) => { %>
-        <%- include('messages', { message: message }) %>
+    <% messages.forEach((message, index) => { %>
+        <%- include('messages', { message: message, index: index }) %>
     <% }); %>
     </ul>
 </body>
