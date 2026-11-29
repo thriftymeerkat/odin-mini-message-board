@@ -11,7 +11,19 @@
     <%- include('navbar', { links: links }) %>
     <h1><%= title %></h1>
     <form method="POST" action="/new">
-        <!-- put your inputs and buttons in here! -->
+        <div>
+            <div>
+                <label for="user">User</label>
+                <input type="text" id="user" name="user">
+            </div>
+            <div>
+                <label for="message">Message</label>
+                <input type="text" id="message" name="message">
+            </div>
+            <div>
+                <button type="submit" value="Submit">Submit</button>
+            </div>
+        </div>
     </form>
 </body>
 </html>
