@@ -1,7 +1,11 @@
-const { links } = require("../links.js");
 const { Router } = require("express");
 
-const indexRouter = Router();
+const router = Router();
+
+const links = [
+  { href: "/", text: "Home" },
+  { href: "/new", text: "New" },
+];
 
 const messages = [
   {
@@ -16,8 +20,22 @@ const messages = [
   }
 ];
 
-indexRouter.get("/", (req, res) => {
+router.get("/", (req, res) => {
     res.render("index", { title: "Mini Messageboard", links: links, messages: messages })
 });
 
-module.exports = indexRouter;
+router.get("/new", (req, res) => {
+  res.render("form", { title: "New Post", links: links })
+});
+
+router.post("/new", (req, res) => {
+  const form = req.body;
+  const user = form.user;
+  const text = form.message;
+
+  messages.push({ text: text, user: user, added: new Date() });
+
+  res.redirect("/")
+})
+
+module.exports = router;
