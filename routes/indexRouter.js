@@ -1,4 +1,5 @@
 const { Router } = require("express");
+const CustomNotFoundError = require("../errors/CustomNotFoundError");
 
 const router = Router();
 
@@ -36,6 +37,17 @@ router.post("/new", (req, res) => {
   messages.push({ text: text, user: user, added: new Date() });
 
   res.redirect("/")
+})
+
+router.get("/messages/:messageId", (req, res, next) => {
+  const { messageId } = req.params;
+  const message = messages[messageId - 1];
+
+  if (!message) {
+    return next(new CustomNotFoundError("Message not found!"))
+  }
+
+  res.render("openedMessage", { title: "Message", links: links, message: message })
 })
 
 module.exports = router;

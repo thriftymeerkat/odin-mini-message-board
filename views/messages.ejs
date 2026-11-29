@@ -1,9 +1,13 @@
 <li>
-    <div><%= message.user %></div>
+    <div>
+        <%= message.user %>
+    </div>
     <div>
         <time class="msg-date" datetime="<%= message.added.toISOString() %>">
             <%= message.added.toISOString() %>
         </time>
     </div>
-    <div><%= message.text %></div>
+    <div>
+        <%= message.text %>
+    </div>
 </li>

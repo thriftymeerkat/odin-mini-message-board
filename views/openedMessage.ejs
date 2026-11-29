@@ -1,0 +1,27 @@
+<!-- new.ejs -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/styles.css">
+    <title>The Odin Project - Mini Message Board</title>
+    <script src="/formatDate.js" defer></script>
+</head>
+<body>
+    <%- include('navbar', { links: links }) %>
+    <h1><%= title %></h1>
+
+    <div>
+        <%= message.user %>
+    </div>
+    <div>
+        <time class="msg-date" datetime="<%= message.added.toISOString() %>">
+            <%= message.added.toISOString() %>
+        </time>
+    </div>
+    <div>
+        <%= message.text %>
+    </div>
+</body>
+</html>
