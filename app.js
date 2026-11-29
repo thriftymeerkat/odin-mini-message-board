@@ -18,18 +18,13 @@ app.use((req, res, next) => {
   next(new CustomNotFoundError("Page not found!"));
 });
 
+// Error-handling middleware goes last
 app.use((err, req, res, next) => {
   console.error(err);
   res.status(err.statusCode || 500).render("404", {
     title: "Something went wrong!",
     message: err.message,
   });
-});
-
-// Error-handling middleware goes last
-app.use((err, req, res, next) => {
-  console.error(err);
-  res.status(err.statusCode || 500).send(err.message);
 });
 
 const PORT = 3000;
