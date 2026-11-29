@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="/styles.css">
     <title>The Odin Project - Mini Message Board</title>
+    <script src="/formatDate.js" defer></script>
 </head>
 <body>
     <%- include('navbar', { links: links }) %>
@@ -15,5 +16,6 @@
     <% messages.forEach((message) => { %>
         <%- include('messages', { message: message }) %>
     <% }); %>
+    </ul>
 </body>
 </html>
