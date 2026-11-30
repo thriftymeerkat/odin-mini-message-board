@@ -7,6 +7,9 @@
     --Abbey: hsl(0, 0%, 29.8%);
     --TropicalBlue: hsl(209.3, 61.6%, 85.7%);
     --ButtonWhite: #EBF3FC;
+    --Helvetica: Helvetica, Arial, sans-serif;
+    --Arial: Arial, Helvetica, sans-serif;
+    --Verdana: Verdana, Geneva, Tahoma, sans-serif;
 }
 
 *,
@@ -41,7 +44,7 @@ ul {
     background-color: var(--AliceBlue);
     padding: 0.5rem;
     font-weight: bold;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-family: var(--Verdana);
     text-decoration: none;
 }
 
@@ -52,7 +55,7 @@ ul {
 h1 {
     display: flex;
     padding: 1rem;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: var(--Arial);
 }
 
 .message-ul {
@@ -61,7 +64,7 @@ h1 {
 
 .messages-ul,
 .opened-message-container {
-    font-family: Helvetica, Arial, sans-serif;
+    font-family: var(--Helvetica);
     width: 100%;
     padding: 1rem;
     overflow: hidden;
@@ -88,7 +91,7 @@ label[for="message"] {
     font-size: 1rem;
     font-weight: bold;
     color: var(--Masala);
-    font-family: Helvetica, Arial, sans-serif;
+    font-family: var(--Helvetica);
 }
 
 .msg-date {
@@ -99,7 +102,7 @@ label[for="message"] {
 button,
 .button {
     color: var(--Matisse);
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-family: var(--Verdana);
     font-weight: bold;
     font-size: 1rem;
     border: 1px solid var(--TropicalBlue);
@@ -138,7 +141,7 @@ form > div {
 input[type="text"],
 textarea[name="message"] {
     font-size: 1rem;
-    font-family: Helvetica, Arial, sans-serif;
+    font-family: var(--Helvetica);
     padding: 0.25rem;
 }
 
@@ -146,11 +149,11 @@ textarea[name="message"] {
     display: flex;
     align-items: center;
     flex-direction: column;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: var(--Arial);
 }
 
 .page-not-found-container > div {
-    font-family: Helvetica, Arial, sans-serif;
+    font-family: var(--Helvetica);
 }
 
 .required {
@@ -158,7 +161,7 @@ textarea[name="message"] {
 }
 
 .required-field-text {
-    font-family: Helvetica, Arial, sans-serif;
+    font-family: var(--Helvetica);
     padding-left: 1rem;
     font-size: 0.75rem;
 }
