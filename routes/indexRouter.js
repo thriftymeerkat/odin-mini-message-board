@@ -22,7 +22,7 @@ const messages = [
 ];
 
 router.get("/", (req, res) => {
-    res.render("index", { title: "Mini Messageboard", links: links, messages: messages })
+    res.render("index", { title: "Message Board", links: links, messages: messages })
 });
 
 router.get("/new", (req, res) => {

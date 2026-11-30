@@ -1,0 +1,66 @@
+:root {
+    --HawkesBlue: hsl(210, 75%, 90%);
+    --Matisse: hsl(210, 50%, 40%);
+    --AliceBlue: hsl(210, 100%, 96.9%);
+    --Danube: hsl(208.9, 53.8%, 59.2%);
+}
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 3rem;
+    background-color: var(--HawkesBlue);
+    padding: 1.25rem;
+    border-bottom: 0.0625rem solid var(--Danube);
+}
+
+ul {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    list-style: none;
+    text-align: center;
+}
+
+.nav-link {
+    color: var(--Matisse);
+    background-color: var(--AliceBlue);
+    padding: 0.5rem;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: none;
+}
+
+.nav-link:hover {
+    text-decoration: underline;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+@media only screen and (min-width: 768px) {
+    nav {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    ul {
+        flex-direction: row;
+        gap: 1rem;
+    }
+}

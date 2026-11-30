@@ -1,10 +1,11 @@
 <!-- navbar.ejs -->
 <nav>
+  <div><a class="nav-link" href="/">Mini Message Board</a></div>
   <ul>
     <% for (let i = 0; i < links.length; i++) { %>
       <li>
-        <a href="<%= links[i].href %>">
-          <span> <%= links[i].text %> </span>
+        <a class="nav-link" href="<%= links[i].href %>">
+          <span><%= links[i].text %></span>
         </a>
       </li>
     <% } %>
