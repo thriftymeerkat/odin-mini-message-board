@@ -51,3 +51,4 @@ router.get("/message/:messageId", (req, res, next) => {
 })
 
 module.exports = router;
+module.exports.links = links;

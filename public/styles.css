@@ -140,6 +140,17 @@ textarea[name="message"] {
     padding: 0.25rem;
 }
 
+.page-not-found-container {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.page-not-found-container > div {
+    font-family: Helvetica, Arial, sans-serif;
+}
+
 @media only screen and (min-width: 768px) {
     nav {
         flex-direction: row;

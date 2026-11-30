@@ -8,8 +8,10 @@
     <title>The Odin Project - Mini Message Board</title>
 </head>
 <body>
-    <h1><%= title %></h1>
-    <div><%= message %></div>
-    <div><a href="/">Click here to go back.</a></div>
+    <%- include('navbar', { links: links }) %>
+    <div class="page-not-found-container">
+        <h1><%= title %></h1>
+        <div><%= message %></div>
+    </div>
 </body>
 </html>

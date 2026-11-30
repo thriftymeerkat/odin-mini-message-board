@@ -3,6 +3,7 @@ const express = require("express");
 const path = require("node:path");
 const app = express();
 const indexRouter = require("./routes/indexRouter");
+const { links } = indexRouter;
 const CustomNotFoundError = require("./errors/CustomNotFoundError");
 
 const assetsPath = path.join(__dirname, "public");
@@ -22,6 +23,7 @@ app.use((req, res, next) => {
 app.use((err, req, res, next) => {
   console.error(err);
   res.status(err.statusCode || 500).render("404", {
+    links: links,
     title: "Something went wrong!",
     message: err.message,
   });
