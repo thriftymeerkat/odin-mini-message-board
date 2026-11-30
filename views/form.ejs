@@ -12,17 +12,15 @@
     <h1><%= title %></h1>
     <form method="POST" action="/new">
         <div>
-            <div>
-                <label for="user">User</label>
-                <input type="text" id="user" name="user" required>
-            </div>
-            <div>
-                <label for="message">Message</label>
-                <textarea id="message" name="message" maxlength="280" required rows="4"></textarea>
-            </div>
-            <div>
-                <button type="submit" value="Submit">Submit</button>
-            </div>
+            <label for="user">User</label>
+            <input type="text" id="user" name="user" maxlength="64" required>
+        </div>
+        <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" maxlength="280" required rows="8"></textarea>
+        </div>
+        <div>
+            <button type="submit" value="Submit">Submit</button>
         </div>
     </form>
 </body>
