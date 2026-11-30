@@ -1,18 +1,12 @@
 <li>
-    <div>
-        <span class="username">
-            <%= message.user %>
-        </span>
-        <span>
-            <time class="msg-date" datetime="<%= message.added.toISOString() %>">
-            <%= message.added.toISOString() %>
-            </time>
-        </span>
-    </div>
-    <div>
-        <%= message.text %>
-    </div>
-    <div>
-        <a href="/message/<%= index %>"><button type="button">Open</button></a>
-    </div>
+    <article aria-labelledby="message-<%= index %>-author">
+        <div class="username-message-container">
+            <header class="message-header">
+                <h2 id="message-<%= index %>-author" class="username"><%= message.user %></h2>
+                <time class="msg-date" datetime="<%= message.added.toISOString() %>"><%= message.added.toISOString() %></time>
+            </header>
+            <p><%= message.text %></p>
+        </div>
+        <a class="button" href="/message/<%= index %>" aria-label="Open message from <%= message.user %>">Open</a>
+    </article>
 </li>

@@ -69,24 +69,23 @@ h1 {
     word-break: break-word;
 }
 
+.messages-ul > li > article,
 .opened-message-container {
     display: flex;
     flex-direction: column;
+    gap: .5rem;
 }
 
-.messages-ul > li {
+.message-header {
     display: flex;
-    flex-direction: column;
-}
-
-.messages-ul > li,
-.opened-message-container {
-    gap: 0.25rem;
+    align-items: center;
+    gap: .5rem;
 }
 
 .username,
 label[for="user"],
 label[for="message"] {
+    font-size: 1rem;
     font-weight: bold;
     color: var(--Masala);
     font-family: Helvetica, Arial, sans-serif;
@@ -97,7 +96,8 @@ label[for="message"] {
     font-size: .75rem;
 }
 
-button {
+button,
+.button {
     color: var(--Matisse);
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-weight: bold;
@@ -110,9 +110,11 @@ button {
     padding: 0.25rem 1rem;
     background: var(--ButtonWhite);
     background: linear-gradient(0deg, rgba(235, 243, 252, 1) 0%, rgba(255, 255, 255, 1) 100%);
+    text-decoration: none;
 }
 
-button:hover {
+button:hover,
+.button:hover {
     cursor: pointer;
     background: #6A9FD1;
     background: linear-gradient(0deg, rgba(106, 159, 209, 1) 0%, rgba(204, 223, 241, 1) 100%);
@@ -149,6 +151,28 @@ textarea[name="message"] {
 
 .page-not-found-container > div {
     font-family: Helvetica, Arial, sans-serif;
+}
+
+.required {
+    color: red;
+}
+
+.required-field-text {
+    font-family: Helvetica, Arial, sans-serif;
+    padding-left: 1rem;
+    font-size: 0.75rem;
+}
+
+.hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 @media only screen and (min-width: 768px) {

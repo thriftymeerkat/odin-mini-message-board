@@ -10,12 +10,14 @@
 </head>
 <body>
     <%- include('navbar', { links: links }) %>
-    <h1><%= title %></h1>
-    <ul class="messages-ul">
-    <!-- views/messages.ejs -->
-    <% messages.forEach((message, index) => { %>
-        <%- include('messages', { message: message, index: index }) %>
-    <% }); %>
-    </ul>
+    <main>
+        <h1><%= title %></h1>
+        <ul class="messages-ul">
+        <!-- views/messages.ejs -->
+        <% messages.forEach((message, index) => { %>
+            <%- include('messages', { message: message, index: index }) %>
+        <% }); %>
+        </ul>
+    </main>
 </body>
 </html>

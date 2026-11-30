@@ -9,19 +9,24 @@
 </head>
 <body>
     <%- include('navbar', { links: links }) %>
-    <h1><%= title %></h1>
-    <form method="POST" action="/new">
-        <div>
-            <label for="user">User</label>
-            <input type="text" id="user" name="user" maxlength="64" required>
-        </div>
-        <div>
-            <label for="message">Message</label>
-            <textarea id="message" name="message" maxlength="280" required rows="8"></textarea>
-        </div>
-        <div>
-            <button type="submit" value="Submit">Submit</button>
-        </div>
-    </form>
+    <main>
+        <h1><%= title %></h1>
+        <p class="required-field-text"><span class="required" aria-hidden="true">*</span> indicates a required field.</p>
+        <form method="POST" action="/new">
+            <div>
+                <label for="user">User <span class="required" aria-hidden="true">*</span></label>
+                <p id="username-hint" class="hidden">Maximum 64 characters.</p>
+                <input type="text" id="user" name="user" maxlength="64" required aria-describedby="username-hint">
+            </div>
+            <div>
+                <label for="message">Message <span class="required" aria-hidden="true">*</span></label>
+                <p id="message-hint" class="hidden">Maximum 280 characters.</p>
+                <textarea id="message" name="message" maxlength="280" required rows="8" aria-describedby="message-hint"></textarea>
+            </div>
+            <div>
+                <button type="submit" value="Submit">Submit</button>
+            </div>
+        </form>
+    </main>
 </body>
 </html>

@@ -1,13 +1,15 @@
 <!-- navbar.ejs -->
-<nav>
-  <div><a class="nav-link" href="/">Mini Message Board</a></div>
-  <ul class="nav-links-ul">
-    <% for (let i = 0; i < links.length; i++) { %>
-      <li>
-        <a class="nav-link" href="<%= links[i].href %>">
-          <span><%= links[i].text %></span>
-        </a>
-      </li>
-    <% } %>
-  </ul>
-</nav>
+<header>
+  <nav>
+    <div><a class="nav-link" href="/">Mini Message Board</a></div>
+    <ul class="nav-links-ul">
+      <% for (let i = 0; i < links.length; i++) { %>
+        <li>
+          <a class="nav-link" href="<%= links[i].href %>"<% if (currentPath === links[i].href) { %> aria-current="page"<% } %>>
+            <span><%= links[i].text %></span>
+          </a>
+        </li>
+      <% } %>
+    </ul>
+  </nav>
+</header>

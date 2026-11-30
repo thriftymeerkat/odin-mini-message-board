@@ -10,22 +10,17 @@
 </head>
 <body>
     <%- include('navbar', { links: links }) %>
-    <h1><%= title %></h1>
-
-    <div class="opened-message-container">
-        <div>
-            <span class="username">
-                <%= message.user %>
-            </span>
-            <span>
-                <time class="msg-date" datetime="<%= message.added.toISOString() %>">
-                <%= message.added.toISOString() %>
-                </time>
-            </span>
-        </div>
-        <div>
-            <%= message.text %>
-        </div>
-    </div>
+    <main>
+        <h1><%= title %></h1>
+        <article class="opened-message-container" aria-labelledby="message-author">
+            <div class="username-message-container">
+                <header class="message-header">
+                    <h2 id="message-author" class="username"><%= message.user %></h2>
+                    <time class="msg-date" datetime="<%= message.added.toISOString() %>"><%= message.added.toISOString() %></time>
+                </header>
+                <p><%= message.text %></p>
+            </div>
+        </article>
+    </main>
 </body>
 </html>
