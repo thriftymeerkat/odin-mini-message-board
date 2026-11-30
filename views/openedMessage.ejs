@@ -12,16 +12,20 @@
     <%- include('navbar', { links: links }) %>
     <h1><%= title %></h1>
 
-    <div>
-        <%= message.user %>
-    </div>
-    <div>
-        <time class="msg-date" datetime="<%= message.added.toISOString() %>">
-            <%= message.added.toISOString() %>
-        </time>
-    </div>
-    <div>
-        <%= message.text %>
+    <div class="opened-message-container">
+        <div>
+            <span class="username">
+                <%= message.user %>
+            </span>
+            <span>
+                <time class="msg-date" datetime="<%= message.added.toISOString() %>">
+                <%= message.added.toISOString() %>
+                </time>
+            </span>
+        </div>
+        <div>
+            <%= message.text %>
+        </div>
     </div>
 </body>
 </html>

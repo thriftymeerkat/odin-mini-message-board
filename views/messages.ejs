@@ -1,11 +1,13 @@
 <li>
     <div>
-        <%= message.user %>
-    </div>
-    <div>
-        <time class="msg-date" datetime="<%= message.added.toISOString() %>">
+        <span class="username">
+            <%= message.user %>
+        </span>
+        <span>
+            <time class="msg-date" datetime="<%= message.added.toISOString() %>">
             <%= message.added.toISOString() %>
-        </time>
+            </time>
+        </span>
     </div>
     <div>
         <%= message.text %>

@@ -11,7 +11,7 @@
 <body>
     <%- include('navbar', { links: links }) %>
     <h1><%= title %></h1>
-    <ul>
+    <ul class="messages-ul">
     <!-- views/messages.ejs -->
     <% messages.forEach((message, index) => { %>
         <%- include('messages', { message: message, index: index }) %>

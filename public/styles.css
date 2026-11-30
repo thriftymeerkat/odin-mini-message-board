@@ -3,6 +3,10 @@
     --Matisse: hsl(210, 50%, 40%);
     --AliceBlue: hsl(210, 100%, 96.9%);
     --Danube: hsl(208.9, 53.8%, 59.2%);
+    --Masala: hsl(0, 0%, 23.9%);
+    --Abbey: hsl(0, 0%, 29.8%);
+    --TropicalBlue: hsl(209.3, 61.6%, 85.7%);
+    --ButtonWhite: #EBF3FC;
 }
 
 *,
@@ -30,7 +34,6 @@ ul {
     flex-direction: column;
     gap: 1.5rem;
     list-style: none;
-    text-align: center;
 }
 
 .nav-link {
@@ -48,9 +51,69 @@ ul {
 
 h1 {
     display: flex;
-    justify-content: center;
     padding: 1rem;
     font-family: Arial, Helvetica, sans-serif;
+}
+
+.message-ul {
+    gap: 2rem;
+}
+
+.messages-ul,
+.opened-message-container {
+    font-family: Helvetica, Arial, sans-serif;
+    width: 100%;
+    padding: 1rem;
+    overflow: hidden;
+    text-wrap: balance;
+    word-break: break-word;
+}
+
+.opened-message-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.messages-ul > li {
+    display: flex;
+    flex-direction: column;
+}
+
+.messages-ul > li,
+.opened-message-container {
+    gap: 0.25rem;
+}
+
+.username {
+    font-weight: bold;
+    color: var(--Masala);
+}
+
+.msg-date {
+    color: var(--Abbey);
+    font-size: .75rem;
+}
+
+button {
+    color: var(--Matisse);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    font-size: 1rem;
+    border: 1px solid var(--TropicalBlue);
+    border-top-right-radius: 16px;
+    border-bottom-right-radius: 16px;
+    letter-spacing: -1px;
+    width: fit-content;
+    padding: 0.25rem 1rem;
+    background: var(--ButtonWhite);
+    background: linear-gradient(0deg, rgba(235, 243, 252, 1) 0%, rgba(255, 255, 255, 1) 100%);
+}
+
+button:hover {
+    cursor: pointer;
+    background: #6A9FD1;
+    background: linear-gradient(0deg, rgba(106, 159, 209, 1) 0%, rgba(204, 223, 241, 1) 100%);
+    color: var(--ButtonWhite);
 }
 
 @media only screen and (min-width: 768px) {
@@ -59,7 +122,7 @@ h1 {
         justify-content: space-between;
     }
 
-    ul {
+    .nav-links-ul {
         flex-direction: row;
         gap: 1rem;
     }
