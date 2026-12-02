@@ -1,6 +1,20 @@
 {
+  "name": "odin-mini-message-board",
+  "version": "1.0.0",
+  "description": "A basic mini message board site using post requests",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "the-odin-project"
+  ],
+  "author": "",
+  "license": "ISC",
   "dependencies": {
-    "ejs": "^7.0.2",
     "express": "^5.3.0"
   }
 }
