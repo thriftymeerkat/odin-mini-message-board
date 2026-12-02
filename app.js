@@ -34,10 +34,15 @@ app.use((err, req, res, next) => {
   });
 });
 
-const PORT = 3000;
-app.listen(PORT, (error) => {
+// Railway configuration
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, "0.0.0.0", (error) => {
+  // This is important!
+  // Without this, any startup errors will silently fail
+  // instead of giving you a helpful error message.
   if (error) {
     throw error;
   }
-  console.log(`Mini Message Board - listening on port ${PORT}!`);
+  console.log(`Express app - listening on port ${PORT}!`);
 });
