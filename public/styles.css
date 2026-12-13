@@ -28,7 +28,7 @@ nav {
     text-align: center;
     gap: 3rem;
     background-color: var(--HawkesBlue);
-    padding: 1.25rem;
+    padding: 1.5rem 1.25rem 1.5rem 1.25rem;
     border-bottom: 0.0625rem solid var(--Danube);
 }
 
@@ -37,6 +37,11 @@ ul {
     flex-direction: column;
     gap: 1.5rem;
     list-style: none;
+}
+
+.nav-links-ul {
+    flex-direction: row;
+    gap: 1rem;
 }
 
 .nav-link {
@@ -86,8 +91,9 @@ h1 {
 }
 
 .username,
-label[for="user"],
-label[for="message"] {
+label[for="username"],
+label[for="message"],
+.errors {
     font-size: 1rem;
     font-weight: bold;
     color: var(--Masala);
@@ -164,6 +170,10 @@ textarea[name="message"] {
     font-family: var(--Helvetica);
     padding-left: 1rem;
     font-size: 0.75rem;
+}
+
+.errors {
+    padding: 1rem;
 }
 
 .hidden {

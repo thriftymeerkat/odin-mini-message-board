@@ -3,7 +3,7 @@ const express = require("express");
 const path = require("node:path");
 const app = express();
 const indexRouter = require("./routes/indexRouter");
-const { links } = indexRouter;
+const links = require("./links/links");
 const CustomNotFoundError = require("./errors/CustomNotFoundError");
 
 const assetsPath = path.join(__dirname, "public");

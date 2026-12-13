@@ -15,7 +15,7 @@
         <article class="opened-message-container" aria-labelledby="message-author">
             <div class="username-message-container">
                 <header class="message-header">
-                    <h2 id="message-author" class="username"><%= message.user %></h2>
+                    <h2 id="message-author" class="username"><%= message.username %></h2>
                     <time class="msg-date" datetime="<%= message.added.toISOString() %>"><%= message.added.toISOString() %></time>
                 </header>
                 <p><%= message.text %></p>

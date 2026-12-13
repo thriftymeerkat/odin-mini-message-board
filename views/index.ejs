@@ -14,8 +14,8 @@
         <h1><%= title %></h1>
         <ul class="messages-ul">
         <!-- views/messages.ejs -->
-        <% messages.forEach((message, index) => { %>
-            <%- include('messages', { message: message, index: index }) %>
+        <% messages.forEach((message) => { %>
+            <%- include('messages', { message }) %>
         <% }); %>
         </ul>
     </main>

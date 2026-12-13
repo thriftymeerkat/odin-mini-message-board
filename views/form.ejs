@@ -14,9 +14,9 @@
         <p class="required-field-text"><span class="required" aria-hidden="true">*</span> indicates a required field.</p>
         <form method="POST" action="/new">
             <div>
-                <label for="user">User <span class="required" aria-hidden="true">*</span></label>
+                <label for="username">Username <span class="required" aria-hidden="true">*</span></label>
                 <p id="username-hint" class="hidden">Maximum 64 characters.</p>
-                <input type="text" id="user" name="user" maxlength="64" required aria-describedby="username-hint">
+                <input type="text" id="username" name="username" maxlength="64" required aria-describedby="username-hint">
             </div>
             <div>
                 <label for="message">Message <span class="required" aria-hidden="true">*</span></label>
@@ -27,6 +27,13 @@
                 <button type="submit" value="Submit">Submit</button>
             </div>
         </form>
+        <% if (errors.length > 0) { %>
+            <ul class="errors">
+                <% errors.forEach(error => { %>
+                    <li><%= error.msg %></li>
+                <% }); %>
+            </ul>
+        <% } %>
     </main>
 </body>
 </html>
