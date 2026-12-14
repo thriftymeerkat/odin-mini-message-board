@@ -1,5 +1,4 @@
 const links = require("../links/links");
-const { Router } = require("express");
 const { body, validationResult, matchedData } = require("express-validator");
 const db = require("../db/queries");
 const CustomNotFoundError = require("../errors/CustomNotFoundError");
